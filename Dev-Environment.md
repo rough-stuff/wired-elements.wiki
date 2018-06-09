@@ -1,4 +1,4 @@
-Here's how to set up your build environment if you're tinkering with wired-elements. 
+Here's how to set up your dev environment if you're tinkering with wired-elements. 
 
 **wired-elements** is a monorepo for the individual element packages. `lerna` is used to manage these packages, and they need to be bootstrapped. 
 
