@@ -46,3 +46,6 @@ We have a horizontal one...
 
 #### Tree Control
 Gah! No! Maybe?
+
+#### Spinner
+Sketchy looking spinner that can be started/stopped
