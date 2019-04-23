@@ -7,9 +7,19 @@ After you have cloned the repository, navigate to the wired-elements folder and 
 npm run bootstrap
 ```
 
-This will install all the npm dependencies and hoist all the individual packages.
+This will install all the npm dependencies and hoist all the individual packages. (Even though wired-elements doesn't depend on much, you'll notice a lot get added to node_modules for setting up the lerna dev environment)
 
-### Serving the packages
+## Compiling
+
+All the code is written in typescript so it needs to be compiled to JavaScript before it could be served up. 
+
+```
+npm run tsc
+```
+
+This will compile individual packages and the output js files will be places in each package's `lib` folder. 
+
+## Trying it out (Serving the packages)
 
 Start the dev server:
 
